@@ -5,8 +5,9 @@ The descriptive metadata schema captures basic characteristics of physical sampl
 
 ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
 --- | -------- | ---- | ---- | ----------- | ----------------------------
-  | resource|  | 1  |  
-1 | identifier| |
+  | resource| Root element | 1  |  
+1 | identifier|C |
+1.1 | identifierType|A |
 2 | name| |
 3 | alternateIdentifiers| |
 3.1 | alternateIdentifiers|C|
@@ -16,7 +17,7 @@ ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
 5 | CollectionIdentifier| |
 5.1 | identifierType| A|
 6 | relatedIdentifiers| |
-6.1 | relatedIdentifier| |
+6.1 | relatedIdentifier|C |
 6.1.1 | identifierType| A|
 6.1.2 | relationType| A|
 7 | description| |
@@ -37,7 +38,7 @@ ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
 9.3.1.1 | identifierType| A|
 9.3.2 | name| C|
 10 |contributors | |
-10.1 |contributor | c|
+10.1 |contributor | C|
 10.1.1 | contributorType|A |
 10.1.1 | identifier| C|
 10.1.1.1 | identifierType| A|
@@ -51,18 +52,18 @@ ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
 11.1.2.1 | identifier| C|
 11.1.2.1.1 | identifierType| A|
 11.1.2.2 | name| c|
-12 | resourcTypes| |
-12.1 | resourcType|C |
+12 | resourceTypes| |
+12.1 | resourceType|C |
 12.2 | alternateResourceTypes| C|
-12.2.1 | alternateResourceType| |
+12.2.1 | alternateResourceType|C |
 13 | materials| |
 13.1 | material|C |
 13.2 | alternateMaterials| C|
-13.2.1 | alternateMaterial| |
+13.2.1 | alternateMaterial| C|
 14 | collectionMethods| |
 14.1 | collectionMethod|C |
 14.2 | alternatecollectionMethods| C|
-14.2.1 | alternatecollectionMethod| |
+14.2.1 | alternatecollectionMethod|C |
 15 | collectionTime| |
 16 | sampleAccess| |
 17 | supplementalMetadata| |
