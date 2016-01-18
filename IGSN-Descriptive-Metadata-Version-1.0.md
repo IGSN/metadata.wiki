@@ -60,7 +60,7 @@ ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
 13.1 | material|C |
 13.2 | alternateMaterials| C|
 13.2.1 | alternateMaterial| C|
-14 | collectionMethods| |
+14 | collectionMethods| |1...1, nillable|term to categorize the process through which the sample was acquired as an independent object.
 14.1 | collectionMethod|C |
 14.2 | alternatecollectionMethods| C|
 14.2.1 | alternatecollectionMethod|C |
