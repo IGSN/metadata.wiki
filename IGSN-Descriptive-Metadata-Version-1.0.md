@@ -1,6 +1,8 @@
 # IGSN Descriptive Metadata Elements #
 Version 1.0 of 2015-01-18
 
+NB! This page may be superceded by the documentation in the development branch.
+
 The descriptive metadata schema captures basic characteristics of physical samples and collections.
 
 ID  | Element  | A/C  | Occ  | Definition  | Description and instructions
