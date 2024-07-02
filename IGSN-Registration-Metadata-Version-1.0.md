@@ -1,5 +1,11 @@
 # IGSN Registration Metadata Elements #
 
+IGSN e.V. and Datacite have entered a strategic partnership. The IGSN e.V. works with [DataCite](https://datacite.org/) to provide a globally recognised persistent identifier for sample identification and tracking that facilitates the efficient sharing of samples and their associated metadata among researchers, institutions, and databases. The registration of IGSNs is now through [DataCite services](https://support.datacite.org/docs/igsn-ids).
+
+The documentation below is no longer relevant.
+
+
+***
 
 Version 1.0 of 2012-07-11
 
